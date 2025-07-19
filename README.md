@@ -1,3 +1,3 @@
 # practicegit
-hi <br>
+hi 
 this is gayathri
